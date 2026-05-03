@@ -19,6 +19,11 @@ It is designed for LaTeX/PDF cheat sheets with:
   <img src="examples/comp2432-cheatsheet-4up.png" alt="COMP2432 4-up cheat sheet preview" width="430">
 </p>
 
+Example PDFs:
+
+- [COMP2432 cheatsheet](examples/comp2432-cheatsheet.pdf)
+- [COMP2432 cheatsheet 4-up print version](examples/comp2432-cheatsheet-4up.pdf)
+
 ## Skill
 
 The skill is here:
