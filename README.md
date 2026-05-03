@@ -34,22 +34,41 @@ exam-cheatsheet/SKILL.md
 
 ## Install
 
-Clone this repo:
+Use any one of these methods.
+
+### Option 1: Clone this repo
 
 ```powershell
 git clone https://github.com/wtw0212/cheatsheet-maker-skills.git
 ```
 
-For Codex:
+Then copy the skill folder.
+
+Codex:
 
 ```powershell
 Copy-Item -Recurse -Force .\cheatsheet-maker-skills\exam-cheatsheet "$env:USERPROFILE\.codex\skills\exam-cheatsheet"
 ```
 
-For Prompthub:
+Prompthub:
 
 ```powershell
 Copy-Item -Recurse -Force .\cheatsheet-maker-skills\exam-cheatsheet "$env:APPDATA\prompthub\data\skills\exam-cheatsheet"
+```
+
+### Option 2: Download the skill file
+
+Download [exam-cheatsheet/SKILL.md](exam-cheatsheet/SKILL.md), then place it inside a folder named `exam-cheatsheet` in your skills directory.
+
+### Option 3: Ask AI to install it
+
+Tell your AI assistant:
+
+```text
+Install this skill from GitHub:
+https://github.com/wtw0212/cheatsheet-maker-skills/blob/main/exam-cheatsheet/SKILL.md
+
+Create a skill folder named exam-cheatsheet and save the file as SKILL.md.
 ```
 
 ## Example Prompts
